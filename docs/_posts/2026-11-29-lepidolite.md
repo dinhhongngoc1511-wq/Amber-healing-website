@@ -4,7 +4,7 @@ stone_name: Lepidolite
 stone_topic: Cảm xúc
 date: 2026-11-29 00:00:00 +0700
 category: Đá năng lượng
-description: Lepidolite được Amber liên hệ với sự bình an, thư giãn và chăm sóc trạng thái cảm xúc khi quá tải. Dòng đá này thường xuất hiện trong những trao đổi về việc dịu lại và chuẩn bị một khoảng nghỉ cho bản thân.
+description: Lepidolite được Amber liên hệ với sự bình an, thư giãn và chăm sóc trạng thái cảm xúc khi quá tải. Dòng đá này hướng bạn chậm lại, lắng nghe những dấu hiệu mệt mỏi và cho phép bản thân có một khoảng nghỉ vừa sức.
 author: Amber Healing
 reading_time: 2 phút
 cover: https://upload.wikimedia.org/wikipedia/commons/5/57/Lepidolite_White_Elephant_SD_we8.jpg
@@ -19,7 +19,7 @@ Có những buổi tối công việc đã xong mà tâm trí vẫn chưa chịu
 
 ## Thư giãn · Dịu lại · Nghỉ ngơi
 
-Lepidolite được Amber liên hệ với sự bình an, thư giãn và chăm sóc trạng thái cảm xúc khi quá tải. Dòng đá này thường xuất hiện trong những trao đổi về việc dịu lại và chuẩn bị một khoảng nghỉ cho bản thân.
+Lepidolite được Amber liên hệ với sự bình an, thư giãn và chăm sóc trạng thái cảm xúc khi quá tải. Dòng đá này hướng bạn chậm lại, lắng nghe những dấu hiệu mệt mỏi và cho phép bản thân có một khoảng nghỉ vừa sức.
 
 Bạn có thể đồng hành cùng vòng trong một nhịp nghỉ tối đơn giản: giảm kích thích, đặt công việc sang bên và ghi lại điều còn khiến mình bận tâm. Điều quan trọng là quan sát trải nghiệm thực tế và nhận ra điều gì giúp mình thấy dễ chịu hơn.
 
