@@ -1,17 +1,21 @@
 ---
-title: "Rose Quartz — Dịu dàng · Mở lòng · Nuôi dưỡng"
-stone_name: "Rose Quartz"
-stone_topic: "Yêu thương bản thân"
+title: Rose Quartz — Dịu dàng · Mở lòng · Nuôi dưỡng
+stone_name: Rose Quartz
+stone_topic: Yêu thương bản thân
 date: 2026-11-29 00:00:00 +0700
-category: "Đá năng lượng"
-description: "Rose Quartz được Amber gắn với tình yêu thuần khiết, lòng trắc ẩn và sự nuôi dưỡng trái tim. So với hướng đối diện những nỗi đau sâu, nét riêng của Rose Quartz là sự mềm mại, bao dung và khả năng mở lòng từng chút một."
-author: "Amber Healing"
-reading_time: "2 phút"
+category: Đá năng lượng
+description: Rose Quartz được Amber gắn với tình yêu thuần khiết, lòng trắc ẩn và sự nuôi dưỡng trái tim. So với hướng đối diện những nỗi đau sâu, nét riêng của Rose Quartz là sự mềm mại, bao dung và khả năng mở lòng từng chút một.
+author: Amber Healing
+reading_time: 2 phút
+cover: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Rosenquarz._H%C3%BChnerkobel%2C_Zwiesel%2C_Bayrischer_Wald-8843.jpg/960px-Rosenquarz._H%C3%BChnerkobel%2C_Zwiesel%2C_Bayrischer_Wald-8843.jpg
+cover_alt: Ảnh tư liệu Rose Quartz; không phải ảnh sản phẩm Amber.
+image_group: false
+image_credit: 'Ảnh tư liệu Rose Quartz; không phải ảnh sản phẩm Amber. [Ảnh: Raimond Spekking](<https://commons.wikimedia.org/wiki/File:Rosenquarz._H%C3%BChnerkobel,_Zwiesel,_Bayrischer_Wald-8843.jpg>) · [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0>).'
 ---
 
 Đôi khi điều mình cần không phải một lời thúc giục mạnh mẽ, mà là được đối xử dịu dàng hơn.
 
-*Phần mô tả năng lượng dưới đây dành riêng cho đá do Amber Healing phát hành, đã được thanh tẩy và kích hoạt bằng phương pháp Reiki. Đây là góc nhìn thực hành năng lượng của Amber; trải nghiệm cần được quan sát theo từng chiếc vòng và trạng thái của người đeo.*
+*Mô tả năng lượng dành riêng cho đá do Amber Healing phát hành, đã được thanh tẩy và kích hoạt Reiki; được chia sẻ theo góc nhìn thực hành năng lượng của Amber.*
 
 ## Dịu dàng · Mở lòng · Nuôi dưỡng
 

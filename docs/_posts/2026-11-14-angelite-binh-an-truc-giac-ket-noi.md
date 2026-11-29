@@ -1,12 +1,12 @@
 ---
-title: "ANGELITE — BÌNH AN · TRỰC GIÁC · KẾT NỐI"
+title: ANGELITE — BÌNH AN · TRỰC GIÁC · KẾT NỐI
 date: 2026-11-14 00:01:00 +0700
-category: "Đá năng lượng"
-description: "Angelite mang nét dịu dàng, gắn với sự bình an, trực giác và khả năng kết nối tâm linh theo góc nhìn thực hành năng lượng của Amber."
-author: "Amber Healing"
-reading_time: "4 phút"
-cover: "/assets/stones/angelite-1202.webp"
-cover_alt: "Những viên Angelite xanh lam nhạt trên nền tối"
+category: Đá năng lượng
+description: Angelite mang nét dịu dàng, gắn với sự bình an, trực giác và khả năng kết nối tâm linh theo góc nhìn thực hành năng lượng của Amber.
+author: Amber Healing
+reading_time: 4 phút
+cover: /assets/stones/angelite-1202.webp
+cover_alt: Những viên Angelite xanh lam nhạt trên nền tối
 ---
 
 Có những lúc bên ngoài quá nhiều tiếng nói, còn bên trong mình lại khó nghe rõ. Mình muốn tìm một hướng đi, nhưng càng cố nghĩ, càng thấy rối. Những lúc ấy, một khoảng lặng có thể giúp mình nhận ra những cảm nhận lâu nay bị bỏ qua.

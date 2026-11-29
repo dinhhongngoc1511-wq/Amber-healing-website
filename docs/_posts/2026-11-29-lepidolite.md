@@ -1,17 +1,21 @@
 ---
-title: "Lepidolite — Thư giãn · Dịu lại · Nghỉ ngơi"
-stone_name: "Lepidolite"
-stone_topic: "Cảm xúc"
+title: Lepidolite — Thư giãn · Dịu lại · Nghỉ ngơi
+stone_name: Lepidolite
+stone_topic: Cảm xúc
 date: 2026-11-29 00:00:00 +0700
-category: "Đá năng lượng"
-description: "Lepidolite được Amber liên hệ với sự bình an, thư giãn và chăm sóc trạng thái cảm xúc khi quá tải. Dòng đá này thường xuất hiện trong những trao đổi về việc dịu lại và chuẩn bị một khoảng nghỉ cho bản thân."
-author: "Amber Healing"
-reading_time: "2 phút"
+category: Đá năng lượng
+description: Lepidolite được Amber liên hệ với sự bình an, thư giãn và chăm sóc trạng thái cảm xúc khi quá tải. Dòng đá này thường xuất hiện trong những trao đổi về việc dịu lại và chuẩn bị một khoảng nghỉ cho bản thân.
+author: Amber Healing
+reading_time: 2 phút
+cover: https://upload.wikimedia.org/wikipedia/commons/5/57/Lepidolite_White_Elephant_SD_we8.jpg
+cover_alt: Ảnh tư liệu Lepidolite; không phải ảnh sản phẩm Amber.
+image_group: false
+image_credit: 'Ảnh tư liệu Lepidolite; không phải ảnh sản phẩm Amber. [Ảnh: Jstuby](<https://commons.wikimedia.org/wiki/File:Lepidolite_White_Elephant_SD_we8.jpg>) · [CC0](<http://creativecommons.org/publicdomain/zero/1.0/deed.en>).'
 ---
 
 Có những buổi tối công việc đã xong mà tâm trí vẫn chưa chịu ngừng chạy.
 
-*Phần mô tả năng lượng dưới đây dành riêng cho đá do Amber Healing phát hành, đã được thanh tẩy và kích hoạt bằng phương pháp Reiki. Đây là góc nhìn thực hành năng lượng của Amber; trải nghiệm cần được quan sát theo từng chiếc vòng và trạng thái của người đeo.*
+*Mô tả năng lượng dành riêng cho đá do Amber Healing phát hành, đã được thanh tẩy và kích hoạt Reiki; được chia sẻ theo góc nhìn thực hành năng lượng của Amber.*
 
 ## Thư giãn · Dịu lại · Nghỉ ngơi
 

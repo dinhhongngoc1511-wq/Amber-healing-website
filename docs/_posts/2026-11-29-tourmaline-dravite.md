@@ -1,21 +1,25 @@
 ---
-title: "Tourmaline Dravite — Nối đất · Hiện diện · Ổn định"
-stone_name: "Tourmaline Dravite"
-stone_topic: "Nối đất"
+title: Tourmaline Dravite — Nối đất · Hiện diện · Ổn định
+stone_name: Tourmaline Dravite
+stone_topic: Nối đất
 date: 2026-11-29 00:00:00 +0700
-category: "Đá năng lượng"
-description: "Tourmaline Dravite được Amber biên soạn theo hướng nối đất. Trọng tâm là trở về cảm nhận hiện tại và xây dựng sự ổn định, để mình không tiếp tục sống hoàn toàn trong dòng suy nghĩ."
-author: "Amber Healing"
-reading_time: "2 phút"
+category: Đá năng lượng
+description: Tourmaline Dravite mang năng lượng nối đất. Trọng tâm là trở về cảm nhận hiện tại và xây dựng sự ổn định, để mình không tiếp tục sống hoàn toàn trong dòng suy nghĩ.
+author: Amber Healing
+reading_time: 2 phút
+cover: https://upload.wikimedia.org/wikipedia/commons/3/3d/Dravite_cristal.jpg
+cover_alt: Ảnh tư liệu Tourmaline Dravite; không phải ảnh sản phẩm Amber.
+image_group: false
+image_credit: 'Ảnh tư liệu Tourmaline Dravite; không phải ảnh sản phẩm Amber. [Ảnh: Vassil](<https://commons.wikimedia.org/wiki/File:Dravite_cristal.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>).'
 ---
 
 Khi đầu óc quá bận với những điều phải lo, mình dễ quên cơ thể cũng đang cần được chăm sóc.
 
-*Phần mô tả năng lượng dưới đây dành riêng cho đá do Amber Healing phát hành, đã được thanh tẩy và kích hoạt bằng phương pháp Reiki. Đây là góc nhìn thực hành năng lượng của Amber; trải nghiệm cần được quan sát theo từng chiếc vòng và trạng thái của người đeo.*
+*Mô tả năng lượng dành riêng cho đá do Amber Healing phát hành, đã được thanh tẩy và kích hoạt Reiki; được chia sẻ theo góc nhìn thực hành năng lượng của Amber.*
 
 ## Nối đất · Hiện diện · Ổn định
 
-Tourmaline Dravite được Amber biên soạn theo hướng nối đất. Trọng tâm là trở về cảm nhận hiện tại và xây dựng sự ổn định, để mình không tiếp tục sống hoàn toàn trong dòng suy nghĩ.
+Tourmaline Dravite mang năng lượng nối đất. Trọng tâm là trở về cảm nhận hiện tại và xây dựng sự ổn định, để mình không tiếp tục sống hoàn toàn trong dòng suy nghĩ.
 
 Thực hành cùng vòng có thể đơn giản như nhận biết hơi thở, thả lỏng bàn tay hoặc hoàn thành một việc chăm sóc cơ bản. Hãy quan sát cảm nhận của riêng mình thay vì cố tạo ra một trải nghiệm đúng với mô tả.
 

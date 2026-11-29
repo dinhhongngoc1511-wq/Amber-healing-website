@@ -1,17 +1,21 @@
 ---
-title: "Black Moonstone — Bảo vệ · Bình ổn · Trực giác"
-stone_name: "Black Moonstone"
-stone_topic: "Bảo vệ"
+title: Black Moonstone — Bảo vệ · Bình ổn · Trực giác
+stone_name: Black Moonstone
+stone_topic: Bảo vệ
 date: 2026-11-29 00:00:00 +0700
-category: "Đá năng lượng"
-description: "Black Moonstone được Amber liên hệ với sự bảo vệ năng lượng, ổn định những dao động cảm xúc và kết nối trực giác. Nét riêng của dòng đá này là một khoảng lặng để quay về với trạng thái bên trong giữa nhiều tác động bên ngoài."
-author: "Amber Healing"
-reading_time: "2 phút"
+category: Đá năng lượng
+description: Black Moonstone được Amber liên hệ với sự bảo vệ năng lượng, ổn định những dao động cảm xúc và kết nối trực giác. Nét riêng của dòng đá này là một khoảng lặng để quay về với trạng thái bên trong giữa nhiều tác động bên ngoài.
+author: Amber Healing
+reading_time: 2 phút
+cover: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Moonstone_NHMLA.png/960px-Moonstone_NHMLA.png
+cover_alt: Ảnh tham khảo Moonstone; không phải mẫu Black Moonstone của Amber.
+image_group: true
+image_credit: 'Ảnh tham khảo Moonstone; không phải mẫu Black Moonstone của Amber. [Ảnh: Eric Polk](<https://commons.wikimedia.org/wiki/File:Moonstone_NHMLA.png>) · [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0>).'
 ---
 
 Khi môi trường xung quanh thay đổi liên tục, mình dễ mất dấu cảm nhận của chính mình.
 
-*Phần mô tả năng lượng dưới đây dành riêng cho đá do Amber Healing phát hành, đã được thanh tẩy và kích hoạt bằng phương pháp Reiki. Đây là góc nhìn thực hành năng lượng của Amber; trải nghiệm cần được quan sát theo từng chiếc vòng và trạng thái của người đeo.*
+*Mô tả năng lượng dành riêng cho đá do Amber Healing phát hành, đã được thanh tẩy và kích hoạt Reiki; được chia sẻ theo góc nhìn thực hành năng lượng của Amber.*
 
 ## Bảo vệ · Bình ổn · Trực giác
 

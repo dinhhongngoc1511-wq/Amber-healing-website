@@ -1,12 +1,14 @@
 ---
-cover: "/assets/art/growth-in-time.webp"
-cover_alt: "Tranh đồng hồ cát với mầm cây và sắc xanh"
-title: "Amethyst – Sự tĩnh lặng và nhận thức sâu"
+cover: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Amethyst._Magaliesburg%2C_South_Africa.jpg/960px-Amethyst._Magaliesburg%2C_South_Africa.jpg
+cover_alt: Mẫu Amethyst.
+title: Amethyst – Sự tĩnh lặng và nhận thức sâu
 date: 2026-07-20
-category: "Đá năng lượng"
-description: "Sắc tím của Amethyst gợi một khoảng lặng để quan sát cảm xúc, lắng nghe bên trong và nhìn sự việc rõ hơn."
-author: "Amber Healing"
-reading_time: "4 phút"
+category: Đá năng lượng
+description: Sắc tím của Amethyst gợi một khoảng lặng để quan sát cảm xúc, lắng nghe bên trong và nhìn sự việc rõ hơn.
+author: Amber Healing
+reading_time: 4 phút
+image_group: false
+image_credit: 'Mẫu Amethyst. [Ảnh: JJ Harrison (https://jjharrison.com.au/)](<https://commons.wikimedia.org/wiki/File:Amethyst._Magaliesburg,_South_Africa.jpg>) · [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0>).'
 ---
 
 Không phải câu trả lời nào cũng xuất hiện khi ta suy nghĩ nhiều hơn.

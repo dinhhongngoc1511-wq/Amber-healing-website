@@ -1,17 +1,21 @@
 ---
-title: "Orthoclase — Nhận diện · Giải phóng · Tái tạo"
-stone_name: "Orthoclase"
-stone_topic: "Cảm xúc"
+title: Orthoclase — Nhận diện · Giải phóng · Tái tạo
+stone_name: Orthoclase
+stone_topic: Cảm xúc
 date: 2026-11-29 00:00:00 +0700
-category: "Đá năng lượng"
-description: "Orthoclase hướng đến sự sáng rõ về cảm xúc và quá trình thay đổi từ bên trong. Dòng đá này gắn với việc nhận diện những căng thẳng đã tích tụ, để mình biết điều gì đang cần được chú ý thay vì tiếp tục cố gắng như chưa có gì xảy ra."
-author: "Amber Healing"
-reading_time: "2 phút"
+category: Đá năng lượng
+description: Orthoclase hướng đến sự sáng rõ về cảm xúc và quá trình thay đổi từ bên trong. Dòng đá này gắn với việc nhận diện những căng thẳng đã tích tụ, để mình biết điều gì đang cần được chú ý thay vì tiếp tục cố gắng như chưa có gì xảy ra.
+author: Amber Healing
+reading_time: 2 phút
+cover: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/OrthoclaseBresil.jpg/960px-OrthoclaseBresil.jpg
+cover_alt: Ảnh tư liệu Orthoclase; không phải ảnh sản phẩm Amber.
+image_group: false
+image_credit: 'Ảnh tư liệu Orthoclase; không phải ảnh sản phẩm Amber. [Ảnh: Didier Descouens](<https://commons.wikimedia.org/wiki/File:OrthoclaseBresil.jpg>) · [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0>).'
 ---
 
 Có những ngày mình thấy mệt và nặng lòng, nhưng nếu được hỏi đang buồn vì điều gì thì lại khó trả lời.
 
-*Phần mô tả năng lượng dưới đây dành riêng cho đá do Amber Healing phát hành, đã được thanh tẩy và kích hoạt bằng phương pháp Reiki. Đây là góc nhìn thực hành năng lượng của Amber; trải nghiệm cần được quan sát theo từng chiếc vòng và trạng thái của người đeo.*
+*Mô tả năng lượng dành riêng cho đá do Amber Healing phát hành, đã được thanh tẩy và kích hoạt Reiki; được chia sẻ theo góc nhìn thực hành năng lượng của Amber.*
 
 ## Nhận diện · Giải phóng · Tái tạo
 

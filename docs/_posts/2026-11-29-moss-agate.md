@@ -1,28 +1,29 @@
 ---
-title: "Moss Agate — Nối đất · Thiên nhiên · Hiện diện"
+title: Moss Agate — Nối đất · Thiên nhiên · Hiện diện
 date: 2026-11-29 00:01:00 +0700
-category: "Đá năng lượng"
-description: "The Crystal Council gắn Moss Agate với sự kết nối thiên nhiên, nối đất và niềm vui từ những điều giản dị. Theo hướng thực hành của Amber, đó là lời nhắc quay về nhịp sống đang diễn ra và nhận biết điều thật sự nuôi dưỡng mình."
-reading_time: "2 phút"
-author: "Amber Healing"
+category: Đá năng lượng
+description: Moss Agate mang nét dịu nhẹ của sự kết nối với thiên nhiên và năng lượng nối đất. Dòng đá này gợi nhắc bạn quay về nhịp sống hiện tại, tìm niềm vui từ những điều giản dị và nhận ra điều thật sự nuôi dưỡng mình.
+reading_time: 2 phút
+author: Amber Healing
+cover: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Moss_agate_1.jpg/960px-Moss_agate_1.jpg
+cover_alt: Ảnh tư liệu Moss Agate; không phải ảnh sản phẩm Amber.
+image_group: false
+image_credit: 'Ảnh tư liệu Moss Agate; không phải ảnh sản phẩm Amber. [Ảnh: James St. John](<https://commons.wikimedia.org/wiki/File:Moss_agate_1.jpg>) · [CC BY 2.0](<https://creativecommons.org/licenses/by/2.0>).'
 ---
 
 Có những ngày mình mải theo đuổi điều lớn mà không còn để ý bữa ăn, ánh sáng hay một khoảng cây xanh.
 
-*Bài viết tham khảo ý nghĩa trong thực hành năng lượng từ The Crystal Council và phát triển phần tự quan sát theo phương pháp Amber. Các ý nghĩa tâm linh không phải kết luận khoa học hay công dụng y khoa. Việc tư vấn tại Amber chỉ áp dụng cho sản phẩm Amber phát hành, sau khi được thanh tẩy và kích hoạt Reiki.*
-
+*Mô tả năng lượng dành riêng cho đá do Amber Healing phát hành, đã được thanh tẩy và kích hoạt Reiki; được chia sẻ theo góc nhìn thực hành năng lượng của Amber.*
 ## Nối đất · Thiên nhiên · Hiện diện
 
-The Crystal Council gắn Moss Agate với sự kết nối thiên nhiên, nối đất và niềm vui từ những điều giản dị. Theo hướng thực hành của Amber, đó là lời nhắc quay về nhịp sống đang diễn ra và nhận biết điều thật sự nuôi dưỡng mình.
+Moss Agate mang nét dịu nhẹ của sự kết nối với thiên nhiên và năng lượng nối đất. Dòng đá này gợi nhắc bạn quay về nhịp sống hiện tại, tìm niềm vui từ những điều giản dị và nhận ra điều thật sự nuôi dưỡng mình.
 
 Bạn có thể dành một khoảng đi bộ, chạm vào đất khi chăm cây hoặc ăn một bữa không vội. Sự hiện diện được nuôi dưỡng qua những lựa chọn cụ thể, thay vì ép bản thân phải thấy vui ngay.
 
-## Đưa điều vừa hiểu vào đời sống
+## Đồng hành trong đời sống
 
 > Điều giản dị nào đang ở gần mà mình thường bỏ qua?
 
 Dành vài phút ngoài trời và ghi lại ba điều mình thực sự nhìn, nghe hoặc cảm nhận.
 
 *Mọi chuyển hóa bền vững đều bắt đầu từ bên trong.*
-
-**Tham khảo:** [The Crystal Council — Moss Agate](https://thecrystalcouncil.com/crystals/moss-agate).

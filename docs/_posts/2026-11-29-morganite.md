@@ -1,21 +1,25 @@
 ---
-title: "Morganite — Mở lòng · Lắng nghe · Bao dung"
-stone_name: "Morganite"
-stone_topic: "Yêu thương bản thân"
+title: Morganite — Mở lòng · Lắng nghe · Bao dung
+stone_name: Morganite
+stone_topic: Yêu thương bản thân
 date: 2026-11-29 00:00:00 +0700
-category: "Đá năng lượng"
-description: "Morganite trong các nội dung Amber gắn với việc nuôi dưỡng trái tim và lắng nghe những cảm xúc sâu bên trong. Điểm nhấn là sự bao dung với trải nghiệm của chính mình, để những điều còn nhạy cảm được nhận biết theo nhịp vừa sức."
-author: "Amber Healing"
-reading_time: "2 phút"
+category: Đá năng lượng
+description: Morganite gắn với việc nuôi dưỡng trái tim và lắng nghe những cảm xúc sâu bên trong. Điểm nhấn là sự bao dung với trải nghiệm của chính mình, để những điều còn nhạy cảm được nhận biết theo nhịp vừa sức.
+author: Amber Healing
+reading_time: 2 phút
+cover: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Morganite%2C_schorl_1.jpg/960px-Morganite%2C_schorl_1.jpg
+cover_alt: Mẫu Morganite đi cùng Schorl.
+image_group: false
+image_credit: 'Mẫu Morganite đi cùng Schorl. [Ảnh: Géry PARENT](<https://commons.wikimedia.org/wiki/File:Morganite,_schorl_1.jpg>) · [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0>).'
 ---
 
 Có những cảm xúc sâu chỉ xuất hiện khi mình bắt đầu cho phép bản thân được quan tâm.
 
-*Phần mô tả năng lượng dưới đây dành riêng cho đá do Amber Healing phát hành, đã được thanh tẩy và kích hoạt bằng phương pháp Reiki. Đây là góc nhìn thực hành năng lượng của Amber; trải nghiệm cần được quan sát theo từng chiếc vòng và trạng thái của người đeo.*
+*Mô tả năng lượng dành riêng cho đá do Amber Healing phát hành, đã được thanh tẩy và kích hoạt Reiki; được chia sẻ theo góc nhìn thực hành năng lượng của Amber.*
 
 ## Mở lòng · Lắng nghe · Bao dung
 
-Morganite trong các nội dung Amber gắn với việc nuôi dưỡng trái tim và lắng nghe những cảm xúc sâu bên trong. Điểm nhấn là sự bao dung với trải nghiệm của chính mình, để những điều còn nhạy cảm được nhận biết theo nhịp vừa sức.
+Morganite gắn với việc nuôi dưỡng trái tim và lắng nghe những cảm xúc sâu bên trong. Điểm nhấn là sự bao dung với trải nghiệm của chính mình, để những điều còn nhạy cảm được nhận biết theo nhịp vừa sức.
 
 Bạn có thể bắt đầu bằng việc gọi tên cảm xúc đang có và tìm một cách chăm sóc phù hợp. Không cần ép mình chia sẻ nhiều hơn mức thoải mái; mỗi bước mở lòng đều cần sự tự nguyện và cảm giác an toàn.
 

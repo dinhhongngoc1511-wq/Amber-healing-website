@@ -1,17 +1,21 @@
 ---
-title: "Peach Moonstone — Mềm mại · Nâng niu · Nuôi dưỡng"
-stone_name: "Peach Moonstone"
-stone_topic: "Yêu thương bản thân"
+title: Peach Moonstone — Mềm mại · Nâng niu · Nuôi dưỡng
+stone_name: Peach Moonstone
+stone_topic: Yêu thương bản thân
 date: 2026-11-29 00:00:00 +0700
-category: "Đá năng lượng"
-description: "Peach Moonstone được Amber gắn với việc chăm sóc những tổn thương liên quan đến tính nữ và nuôi dưỡng đứa trẻ bên trong. Sắc thái riêng là sự mềm mại, cho phép mình bộc lộ nhu cầu và thôi ép bản thân lúc nào cũng phải cứng cỏi."
-author: "Amber Healing"
-reading_time: "2 phút"
+category: Đá năng lượng
+description: Peach Moonstone được Amber gắn với việc chăm sóc những tổn thương liên quan đến tính nữ và nuôi dưỡng đứa trẻ bên trong. Sắc thái riêng là sự mềm mại, cho phép mình bộc lộ nhu cầu và thôi ép bản thân lúc nào cũng phải cứng cỏi.
+author: Amber Healing
+reading_time: 2 phút
+cover: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/MoonstoneGem.jpg/960px-MoonstoneGem.jpg
+cover_alt: Ảnh tham khảo Moonstone; không phải mẫu Peach Moonstone của Amber.
+image_group: true
+image_credit: 'Ảnh tham khảo Moonstone; không phải mẫu Peach Moonstone của Amber. [Ảnh: Meganpru](<https://commons.wikimedia.org/wiki/File:MoonstoneGem.jpg>) · [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0>).'
 ---
 
 Khi đã quen gồng mình để lo cho mọi thứ, mình có thể quên mất cảm giác được nâng niu.
 
-*Phần mô tả năng lượng dưới đây dành riêng cho đá do Amber Healing phát hành, đã được thanh tẩy và kích hoạt bằng phương pháp Reiki. Đây là góc nhìn thực hành năng lượng của Amber; trải nghiệm cần được quan sát theo từng chiếc vòng và trạng thái của người đeo.*
+*Mô tả năng lượng dành riêng cho đá do Amber Healing phát hành, đã được thanh tẩy và kích hoạt Reiki; được chia sẻ theo góc nhìn thực hành năng lượng của Amber.*
 
 ## Mềm mại · Nâng niu · Nuôi dưỡng
 

@@ -1,21 +1,25 @@
 ---
-title: "Malachite — Bảo vệ · Giữ mình · Ranh giới"
-stone_name: "Malachite"
-stone_topic: "Bảo vệ"
+title: Malachite — Bảo vệ · Giữ mình · Ranh giới
+stone_name: Malachite
+stone_topic: Bảo vệ
 date: 2026-11-29 00:00:00 +0700
-category: "Đá năng lượng"
-description: "Malachite nằm trong nhóm bảo vệ năng lượng Amber đã biên soạn. Bài viết giữ trọng tâm ở việc chăm sóc không gian riêng và nhận biết những tác động đang ảnh hưởng đến cảm xúc, lựa chọn của mình."
-author: "Amber Healing"
-reading_time: "2 phút"
+category: Đá năng lượng
+description: Malachite gắn với ý nghĩa bảo vệ năng lượng và sự chủ động trong thay đổi. Dòng đá này hướng bạn nhận biết những tác động đang ảnh hưởng đến cảm xúc, chăm sóc không gian riêng và giữ giới hạn phù hợp.
+author: Amber Healing
+reading_time: 2 phút
+cover: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Malachite%2C_Zaire.jpg/960px-Malachite%2C_Zaire.jpg
+cover_alt: Ảnh tư liệu Malachite; không phải ảnh sản phẩm Amber.
+image_group: false
+image_credit: 'Ảnh tư liệu Malachite; không phải ảnh sản phẩm Amber. [Ảnh: JJ Harrison (https://www.jjharrison.com.au/)](<https://commons.wikimedia.org/wiki/File:Malachite,_Zaire.jpg>) · [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0>).'
 ---
 
 Đôi khi mình chỉ nhận ra đã quá sức sau khi dành hết sự chú ý cho những gì diễn ra bên ngoài.
 
-*Phần mô tả năng lượng dưới đây dành riêng cho đá do Amber Healing phát hành, đã được thanh tẩy và kích hoạt bằng phương pháp Reiki. Đây là góc nhìn thực hành năng lượng của Amber; trải nghiệm cần được quan sát theo từng chiếc vòng và trạng thái của người đeo.*
+*Mô tả năng lượng dành riêng cho đá do Amber Healing phát hành, đã được thanh tẩy và kích hoạt Reiki; được chia sẻ theo góc nhìn thực hành năng lượng của Amber.*
 
 ## Bảo vệ · Giữ mình · Ranh giới
 
-Malachite nằm trong nhóm bảo vệ năng lượng Amber đã biên soạn. Bài viết giữ trọng tâm ở việc chăm sóc không gian riêng và nhận biết những tác động đang ảnh hưởng đến cảm xúc, lựa chọn của mình.
+Malachite gắn với ý nghĩa bảo vệ năng lượng và sự chủ động trong thay đổi. Dòng đá này hướng bạn nhận biết những tác động đang ảnh hưởng đến cảm xúc, chăm sóc không gian riêng và giữ giới hạn phù hợp.
 
 Bạn có thể dùng chiếc vòng như lời nhắc nhìn lại môi trường, nhịp tiếp xúc và điều mình đang cho phép đi vào đời sống. Trải nghiệm với từng vòng cần được quan sát theo trạng thái cụ thể của người đeo.
 

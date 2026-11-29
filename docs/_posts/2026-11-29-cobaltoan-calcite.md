@@ -1,21 +1,25 @@
 ---
-title: "Cobaltoan Calcite — Nhận diện · Thấu hiểu · Mở lòng"
-stone_name: "Cobaltoan Calcite"
-stone_topic: "Yêu thương bản thân"
+title: Cobaltoan Calcite — Nhận diện · Thấu hiểu · Mở lòng
+stone_name: Cobaltoan Calcite
+stone_topic: Yêu thương bản thân
 date: 2026-11-29 00:00:00 +0700
-category: "Đá năng lượng"
-description: "Cobaltoan Calcite trong những nội dung Amber đã biên soạn gắn với việc nhận diện tổn thương và những nỗi sợ sâu bên dưới phản ứng. Dòng đá này hướng sự chú ý vào điều trái tim đang cố bảo vệ, để mình hiểu nhu cầu của bản thân rõ hơn."
-author: "Amber Healing"
-reading_time: "2 phút"
+category: Đá năng lượng
+description: Cobaltoan Calcite gắn với việc nhận diện tổn thương và những nỗi sợ sâu bên dưới phản ứng. Dòng đá này hướng sự chú ý vào điều trái tim đang cố bảo vệ, để mình hiểu nhu cầu của bản thân rõ hơn.
+author: Amber Healing
+reading_time: 2 phút
+cover: https://upload.wikimedia.org/wikipedia/commons/a/a0/Cobaltoan_calcite_%28Shaba%2C_Zaire%29.jpg
+cover_alt: Ảnh tư liệu Cobaltoan Calcite; không phải ảnh sản phẩm Amber.
+image_group: false
+image_credit: 'Ảnh tư liệu Cobaltoan Calcite; không phải ảnh sản phẩm Amber. [Ảnh: James St. John](<https://commons.wikimedia.org/wiki/File:Cobaltoan_calcite_(Shaba,_Zaire).jpg>) · [CC BY 2.0](<https://creativecommons.org/licenses/by/2.0>).'
 ---
 
 Có khi mình phản ứng rất mạnh với một chuyện nhỏ, rồi không hiểu vì sao bản thân lại như vậy.
 
-*Phần mô tả năng lượng dưới đây dành riêng cho đá do Amber Healing phát hành, đã được thanh tẩy và kích hoạt bằng phương pháp Reiki. Đây là góc nhìn thực hành năng lượng của Amber; trải nghiệm cần được quan sát theo từng chiếc vòng và trạng thái của người đeo.*
+*Mô tả năng lượng dành riêng cho đá do Amber Healing phát hành, đã được thanh tẩy và kích hoạt Reiki; được chia sẻ theo góc nhìn thực hành năng lượng của Amber.*
 
 ## Nhận diện · Thấu hiểu · Mở lòng
 
-Cobaltoan Calcite trong những nội dung Amber đã biên soạn gắn với việc nhận diện tổn thương và những nỗi sợ sâu bên dưới phản ứng. Dòng đá này hướng sự chú ý vào điều trái tim đang cố bảo vệ, để mình hiểu nhu cầu của bản thân rõ hơn.
+Cobaltoan Calcite gắn với việc nhận diện tổn thương và những nỗi sợ sâu bên dưới phản ứng. Dòng đá này hướng sự chú ý vào điều trái tim đang cố bảo vệ, để mình hiểu nhu cầu của bản thân rõ hơn.
 
 Bạn có thể quan sát một tình huống gần đây: điều gì đã xảy ra, mình đã hiểu nó thế nào và sợ điều gì sẽ tiếp diễn. Nhìn lại bằng sự tò mò giúp mình có thêm lựa chọn, thay vì chỉ đánh giá phản ứng của mình là đúng hay sai.
 

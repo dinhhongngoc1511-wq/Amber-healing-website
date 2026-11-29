@@ -1,12 +1,14 @@
 ---
-cover: "/assets/art/everyday-flowers.webp"
-cover_alt: "Tranh túi vải trắng đựng hoa vàng"
-title: "Feather Fluorite – Sự tĩnh lặng và sáng tạo tinh tế"
+cover: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Fluorite%2C_Oltschi-Alp%2C_Brienzwiler%2C_Berner_Oberland%2C_Switzerland-8783.jpg/960px-Fluorite%2C_Oltschi-Alp%2C_Brienzwiler%2C_Berner_Oberland%2C_Switzerland-8783.jpg
+cover_alt: Ảnh tham khảo Fluorite; không phải mẫu Feather Fluorite – Sự Tĩnh Lặng Và Sáng Tạo Tinh Tế của Amber.
+title: Feather Fluorite – Sự tĩnh lặng và sáng tạo tinh tế
 date: 2026-07-18
-category: "Đá năng lượng"
-description: "Những đường vân như lông vũ khiến Feather Fluorite trở thành một điểm neo đẹp cho sự tĩnh lại, tập trung và sáng tạo nhẹ nhàng."
-author: "Amber Healing"
-reading_time: "4 phút"
+category: Đá năng lượng
+description: Những đường vân như lông vũ khiến Feather Fluorite trở thành một điểm neo đẹp cho sự tĩnh lại, tập trung và sáng tạo nhẹ nhàng.
+author: Amber Healing
+reading_time: 4 phút
+image_group: true
+image_credit: 'Ảnh tham khảo Fluorite; không phải mẫu Feather Fluorite – Sự Tĩnh Lặng Và Sáng Tạo Tinh Tế của Amber. [Ảnh: Raimond Spekking](<https://commons.wikimedia.org/wiki/File:Fluorite,_Oltschi-Alp,_Brienzwiler,_Berner_Oberland,_Switzerland-8783.jpg>) · [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0>).'
 ---
 
 Có những giai đoạn đầu óc chứa quá nhiều tiếng nói. Ý tưởng vẫn ở đó, nhưng sự quá tải khiến ta khó chạm tới chúng. Càng cố nghĩ, mọi thứ càng rối.

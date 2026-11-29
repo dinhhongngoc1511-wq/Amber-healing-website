@@ -1,21 +1,21 @@
 ---
 gallery:
-  - src: "/assets/stones/lattice-lace-agate-1124.webp"
-    alt: "Lattice Lace Agate của Amber Healing, góc nhìn 1"
-  - src: "/assets/stones/lattice-lace-agate-1121.webp"
-    alt: "Lattice Lace Agate của Amber Healing, góc nhìn 2"
-  - src: "/assets/stones/lattice-lace-agate-1127.webp"
-    alt: "Lattice Lace Agate của Amber Healing, góc nhìn 3"
-  - src: "/assets/stones/lattice-lace-agate-1125.webp"
-    alt: "Lattice Lace Agate của Amber Healing, góc nhìn 4"
-title: "LATTICE LACE AGATE — VỮNG VÀNG · SÁNG RÕ · KẾT NỐI"
+- src: /assets/stones/lattice-lace-agate-1124.webp
+  alt: Lattice Lace Agate của Amber Healing, góc nhìn 1
+- src: /assets/stones/lattice-lace-agate-1121.webp
+  alt: Lattice Lace Agate của Amber Healing, góc nhìn 2
+- src: /assets/stones/lattice-lace-agate-1127.webp
+  alt: Lattice Lace Agate của Amber Healing, góc nhìn 3
+- src: /assets/stones/lattice-lace-agate-1125.webp
+  alt: Lattice Lace Agate của Amber Healing, góc nhìn 4
+title: LATTICE LACE AGATE — VỮNG VÀNG · SÁNG RÕ · KẾT NỐI
 date: 2026-11-12 00:00:00 +0700
-category: "Đá năng lượng"
-description: "Lattice Lace Agate mang nét dịu dàng nhưng có chiều sâu, hướng bạn về sự ổn định bên trong khi cuộc sống có nhiều xáo trộn."
-author: "Amber Healing"
-reading_time: "2 phút"
-cover: "/assets/stones/lattice-lace-agate-1124.webp"
-cover_alt: "Lattice Lace Agate của Amber Healing với đường vân đan xen trên nền gỗ"
+category: Đá năng lượng
+description: Lattice Lace Agate mang nét dịu dàng nhưng có chiều sâu, hướng bạn về sự ổn định bên trong khi cuộc sống có nhiều xáo trộn.
+author: Amber Healing
+reading_time: 2 phút
+cover: /assets/stones/lattice-lace-agate-1124.webp
+cover_alt: Lattice Lace Agate của Amber Healing với đường vân đan xen trên nền gỗ
 ---
 
 Theo góc nhìn thực hành năng lượng của Amber, Lattice Lace Agate mang nét dịu dàng nhưng có chiều sâu, hướng bạn về sự ổn định bên trong khi cuộc sống có nhiều xáo trộn.
@@ -27,4 +27,3 @@ Lattice Lace Agate còn gắn với sự kết nối giữa nền tảng vững 
 Một người bạn đồng hành dành cho những lúc bạn cần bình tâm, sắp xếp lại dòng suy nghĩ và bước tiếp với định hướng rõ ràng hơn.
 
 Phần mô tả năng lượng này dành riêng cho Lattice Lace Agate do Amber Healing thanh tẩy và kích hoạt bằng phương pháp Reiki.
-

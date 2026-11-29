@@ -1,12 +1,14 @@
 ---
-cover: "/assets/art/toward-the-sun.webp"
-cover_alt: "Tranh cô gái đứng trên những viên đá hướng về mặt trời"
-title: "Black Tourmaline – Sự vững vàng và ranh giới"
+cover: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Schorl_-_Galil%C3%A9ia%2C_Minas_Gerais%2C_Brazil.jpg/960px-Schorl_-_Galil%C3%A9ia%2C_Minas_Gerais%2C_Brazil.jpg
+cover_alt: Mẫu Black Tourmaline (Schorl).
+title: Black Tourmaline – Sự vững vàng và ranh giới
 date: 2026-07-19
-category: "Đá năng lượng"
-description: "Black Tourmaline mang vẻ đẹp chắc chắn, phù hợp làm điểm neo cho sự vững vàng và việc trở về với ranh giới của chính mình."
-author: "Amber Healing"
-reading_time: "4 phút"
+category: Đá năng lượng
+description: Black Tourmaline mang vẻ đẹp chắc chắn, phù hợp làm điểm neo cho sự vững vàng và việc trở về với ranh giới của chính mình.
+author: Amber Healing
+reading_time: 4 phút
+image_group: false
+image_credit: 'Mẫu Black Tourmaline (Schorl). [Ảnh: Ivar Leidus](<https://commons.wikimedia.org/wiki/File:Schorl_-_Galil%C3%A9ia,_Minas_Gerais,_Brazil.jpg>) · [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0>).'
 ---
 
 Có những ngày bạn bước ra khỏi một cuộc trò chuyện và cảm thấy như năng lượng của mình đã bị kéo đi hết. Không hẳn vì người kia làm điều gì quá lớn, mà vì bạn đã cố lắng nghe, giải thích, làm dịu và giữ mọi thứ ổn thỏa quá lâu.

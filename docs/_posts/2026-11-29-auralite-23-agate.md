@@ -1,21 +1,25 @@
 ---
-title: "Auralite-23 Agate — Chiều sâu · Nối đất · Cân bằng"
-stone_name: "Auralite-23 Agate"
-stone_topic: "Nối đất"
+title: Auralite-23 Agate — Chiều sâu · Nối đất · Cân bằng
+stone_name: Auralite-23 Agate
+stone_topic: Nối đất
 date: 2026-11-29 00:00:00 +0700
-category: "Đá năng lượng"
-description: "Auralite-23 Agate từng được Amber diễn giải như sự kết nối giữa chiều sâu nhận thức và nền tảng ổn định, nối đất. Nét riêng là khám phá bên trong nhưng vẫn giữ sự hiện diện với công việc, cơ thể và những lựa chọn hằng ngày."
-author: "Amber Healing"
-reading_time: "2 phút"
+category: Đá năng lượng
+description: Auralite-23 Agate gợi nhắc sự kết nối giữa chiều sâu nhận thức và nền tảng ổn định, nối đất. Nét riêng là khám phá bên trong nhưng vẫn giữ sự hiện diện với công việc, cơ thể và những lựa chọn hằng ngày.
+author: Amber Healing
+reading_time: 2 phút
+cover: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/AGATE-COLLECTION_GEORGI_ZLATARSKI_1.jpg/960px-AGATE-COLLECTION_GEORGI_ZLATARSKI_1.jpg
+cover_alt: Ảnh tham khảo Agate; không phải mẫu Auralite-23 Agate của Amber.
+image_group: true
+image_credit: 'Ảnh tham khảo Agate; không phải mẫu Auralite-23 Agate của Amber. [Ảnh: Motekov](<https://commons.wikimedia.org/wiki/File:AGATE-COLLECTION_GEORGI_ZLATARSKI_1.jpg>) · [CC BY 4.0](<https://creativecommons.org/licenses/by/4.0>).'
 ---
 
 Hiểu ra nhiều điều trong thiền hay chiêm nghiệm sẽ có ý nghĩa hơn khi mình đưa được chúng vào đời sống.
 
-*Phần mô tả năng lượng dưới đây dành riêng cho đá do Amber Healing phát hành, đã được thanh tẩy và kích hoạt bằng phương pháp Reiki. Đây là góc nhìn thực hành năng lượng của Amber; trải nghiệm cần được quan sát theo từng chiếc vòng và trạng thái của người đeo.*
+*Mô tả năng lượng dành riêng cho đá do Amber Healing phát hành, đã được thanh tẩy và kích hoạt Reiki; được chia sẻ theo góc nhìn thực hành năng lượng của Amber.*
 
 ## Chiều sâu · Nối đất · Cân bằng
 
-Auralite-23 Agate từng được Amber diễn giải như sự kết nối giữa chiều sâu nhận thức và nền tảng ổn định, nối đất. Nét riêng là khám phá bên trong nhưng vẫn giữ sự hiện diện với công việc, cơ thể và những lựa chọn hằng ngày.
+Auralite-23 Agate gợi nhắc sự kết nối giữa chiều sâu nhận thức và nền tảng ổn định, nối đất. Nét riêng là khám phá bên trong nhưng vẫn giữ sự hiện diện với công việc, cơ thể và những lựa chọn hằng ngày.
 
 Bạn có thể dùng chiếc vòng như lời nhắc nối một nhận ra với một việc làm cụ thể. Nếu nhận ra mình cần giữ ranh giới, bước thực hành có thể là nói rõ thời gian mình có thể hỗ trợ.
 

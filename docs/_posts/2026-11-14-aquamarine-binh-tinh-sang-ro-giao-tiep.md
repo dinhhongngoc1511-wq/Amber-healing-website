@@ -1,19 +1,19 @@
 ---
-title: "AQUAMARINE — BÌNH TĨNH · SÁNG RÕ · GIAO TIẾP"
+title: AQUAMARINE — BÌNH TĨNH · SÁNG RÕ · GIAO TIẾP
 date: 2026-11-14 00:02:00 +0700
-category: "Đá năng lượng"
-description: "Aquamarine gắn với sự bình tĩnh và sáng rõ trong giao tiếp — tạo khoảng lặng để mình hiểu điều muốn nói và diễn đạt bằng sự chân thành, tự tin."
-author: "Amber Healing"
-reading_time: "4 phút"
-cover: "/assets/stones/aquamarine-2.webp"
-cover_alt: "Trang sức Aquamarine của Amber Healing"
+category: Đá năng lượng
+description: Aquamarine gắn với sự bình tĩnh và sáng rõ trong giao tiếp — tạo khoảng lặng để mình hiểu điều muốn nói và diễn đạt bằng sự chân thành, tự tin.
+author: Amber Healing
+reading_time: 4 phút
+cover: /assets/stones/aquamarine-2.webp
+cover_alt: Trang sức Aquamarine của Amber Healing
 gallery:
-  - src: "/assets/stones/aquamarine-1.webp"
-    alt: "Aquamarine của Amber Healing, ảnh 1"
-  - src: "/assets/stones/aquamarine-2.webp"
-    alt: "Trang sức Aquamarine của Amber Healing, ảnh 2"
-  - src: "/assets/stones/aquamarine-3.webp"
-    alt: "Trang sức Aquamarine của Amber Healing, ảnh 3"
+- src: /assets/stones/aquamarine-1.webp
+  alt: Aquamarine của Amber Healing, ảnh 1
+- src: /assets/stones/aquamarine-2.webp
+  alt: Trang sức Aquamarine của Amber Healing, ảnh 2
+- src: /assets/stones/aquamarine-3.webp
+  alt: Trang sức Aquamarine của Amber Healing, ảnh 3
 ---
 
 Có những cuộc trò chuyện mà điều mình muốn nói và điều người kia nghe được lại rất khác nhau. Mình muốn được thấu hiểu, nhưng vì đang giận nên lời nói trở nên gay gắt. Mình có nhiều điều muốn chia sẻ, nhưng đến lúc mở lời lại lúng túng, không biết bắt đầu từ đâu.

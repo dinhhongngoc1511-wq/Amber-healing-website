@@ -1,21 +1,25 @@
 ---
-title: "Hemimorphite — Lắng nghe · Mở lòng · Giao tiếp"
-stone_name: "Hemimorphite"
-stone_topic: "Giao tiếp"
+title: Hemimorphite — Lắng nghe · Mở lòng · Giao tiếp
+stone_name: Hemimorphite
+stone_topic: Giao tiếp
 date: 2026-11-29 00:00:00 +0700
-category: "Đá năng lượng"
-description: "Hemimorphite được Amber biên soạn theo những tình huống giao tiếp với người yêu, bạn đời và người thân. Nét riêng là chậm lại để nghe cảm xúc, chọn từ ngữ và giọng điệu mềm hơn, tạo không gian cho sự chân thành."
-author: "Amber Healing"
-reading_time: "2 phút"
+category: Đá năng lượng
+description: Hemimorphite đồng hành trong những tình huống giao tiếp với người yêu, bạn đời và người thân. Nét riêng là chậm lại để nghe cảm xúc, chọn từ ngữ và giọng điệu mềm hơn, tạo không gian cho sự chân thành.
+author: Amber Healing
+reading_time: 2 phút
+cover: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Hemimorphite_-_Mapimi%2C_Durango%2C_Mexico.jpg/960px-Hemimorphite_-_Mapimi%2C_Durango%2C_Mexico.jpg
+cover_alt: Ảnh tư liệu Hemimorphite; không phải ảnh sản phẩm Amber.
+image_group: false
+image_credit: 'Ảnh tư liệu Hemimorphite; không phải ảnh sản phẩm Amber. [Ảnh: Ivar Leidus](<https://commons.wikimedia.org/wiki/File:Hemimorphite_-_Mapimi,_Durango,_Mexico.jpg>) · [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0>).'
 ---
 
 Trong một cuộc cãi vã, có khi mình muốn được hiểu nhưng lời nói lại làm hai người xa nhau hơn.
 
-*Phần mô tả năng lượng dưới đây dành riêng cho đá do Amber Healing phát hành, đã được thanh tẩy và kích hoạt bằng phương pháp Reiki. Đây là góc nhìn thực hành năng lượng của Amber; trải nghiệm cần được quan sát theo từng chiếc vòng và trạng thái của người đeo.*
+*Mô tả năng lượng dành riêng cho đá do Amber Healing phát hành, đã được thanh tẩy và kích hoạt Reiki; được chia sẻ theo góc nhìn thực hành năng lượng của Amber.*
 
 ## Lắng nghe · Mở lòng · Giao tiếp
 
-Hemimorphite được Amber biên soạn theo những tình huống giao tiếp với người yêu, bạn đời và người thân. Nét riêng là chậm lại để nghe cảm xúc, chọn từ ngữ và giọng điệu mềm hơn, tạo không gian cho sự chân thành.
+Hemimorphite đồng hành trong những tình huống giao tiếp với người yêu, bạn đời và người thân. Nét riêng là chậm lại để nghe cảm xúc, chọn từ ngữ và giọng điệu mềm hơn, tạo không gian cho sự chân thành.
 
 Khi thôi chỉ cố thắng cuộc tranh luận, mình có thể nhận ra điều đang đau và điều mình thật sự cần. Một câu nói rõ cảm nhận sẽ tạo cơ hội để người kia hiểu mình hơn những lời công kích hoặc đoán ý.
 

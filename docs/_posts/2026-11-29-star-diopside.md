@@ -1,28 +1,29 @@
 ---
-title: "Star Diopside — Chiêm nghiệm · Hiện diện · Hiểu mình"
+title: Star Diopside — Chiêm nghiệm · Hiện diện · Hiểu mình
 date: 2026-11-29 00:01:00 +0700
-category: "Đá năng lượng"
-description: "The Crystal Council mô tả Diopside có nhiều màu, trong đó một số mẫu đen thể hiện hiệu ứng sao khi được chế tác phù hợp. Nội dung năng lượng của nguồn tham khảo nói về Diopside nói chung, liên hệ với chiêm nghiệm, cảm xúc và kết nối với thiên nhiên; không phải mô tả riêng đã kiểm chứng cho mọi mẫu Star Diopside."
-reading_time: "2 phút"
-author: "Amber Healing"
+category: Đá năng lượng
+description: Star Diopside gắn với sự chiêm nghiệm và khả năng quay về hiện tại. Trong thực hành của Amber, dòng đá này là lời nhắc dành một khoảng yên để lắng nghe cảm xúc, hiểu nhu cầu của mình và kết nối với nhịp sống tự nhiên.
+reading_time: 2 phút
+author: Amber Healing
+cover: https://upload.wikimedia.org/wikipedia/commons/1/13/Black-star-diopside-oval-18x1350mm-22ct-item080pe.jpg
+cover_alt: Ảnh tư liệu Star Diopside; không phải ảnh sản phẩm Amber.
+image_group: false
+image_credit: 'Ảnh tư liệu Star Diopside; không phải ảnh sản phẩm Amber. [Ảnh: Ktmsgroup](<https://commons.wikimedia.org/wiki/File:Black-star-diopside-oval-18x1350mm-22ct-item080pe.jpg>) · [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0>).'
 ---
 
 Có những cảm xúc trở nên dễ hiểu hơn khi mình dành thời gian nhìn lại mà không vội phán xét.
 
-*Bài viết tham khảo ý nghĩa trong thực hành năng lượng từ The Crystal Council và phát triển phần tự quan sát theo phương pháp Amber. Các ý nghĩa tâm linh không phải kết luận khoa học hay công dụng y khoa. Việc tư vấn tại Amber chỉ áp dụng cho sản phẩm Amber phát hành, sau khi được thanh tẩy và kích hoạt Reiki.*
-
+*Mô tả năng lượng dành riêng cho đá do Amber Healing phát hành, đã được thanh tẩy và kích hoạt Reiki; được chia sẻ theo góc nhìn thực hành năng lượng của Amber.*
 ## Chiêm nghiệm · Hiện diện · Hiểu mình
 
-The Crystal Council mô tả Diopside có nhiều màu, trong đó một số mẫu đen thể hiện hiệu ứng sao khi được chế tác phù hợp. Nội dung năng lượng của nguồn tham khảo nói về Diopside nói chung, liên hệ với chiêm nghiệm, cảm xúc và kết nối với thiên nhiên; không phải mô tả riêng đã kiểm chứng cho mọi mẫu Star Diopside.
+Star Diopside gắn với sự chiêm nghiệm và khả năng quay về hiện tại. Trong thực hành của Amber, dòng đá này là lời nhắc dành một khoảng yên để lắng nghe cảm xúc, hiểu nhu cầu của mình và kết nối với nhịp sống tự nhiên.
 
-Với Amber, bạn có thể dùng khoảng tĩnh để gọi tên cảm xúc và quan sát điều đang kích hoạt nó. Không cần suy ra ký ức tiền kiếp hay một nguyên nhân ẩn chỉ từ cảm giác khi cầm đá.
+Với Amber, bạn có thể dùng khoảng tĩnh để gọi tên cảm xúc và quan sát điều đang kích hoạt nó. Hãy bắt đầu từ những tình huống thực tế và điều cơ thể đang cảm nhận.
 
-## Đưa điều vừa hiểu vào đời sống
+## Đồng hành trong đời sống
 
 > Cảm xúc này xuất hiện trong hoàn cảnh nào và đang nhắc mình về nhu cầu gì?
 
 Ghi lại tình huống, cảm nhận cơ thể và nhu cầu trước khi tìm cách giải quyết.
 
 *Mọi chuyển hóa bền vững đều bắt đầu từ bên trong.*
-
-**Tham khảo:** [The Crystal Council — Star Diopside](https://thecrystalcouncil.com/crystals/diopside).

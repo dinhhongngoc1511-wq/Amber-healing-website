@@ -1,17 +1,21 @@
 ---
-title: "Iddingsite — Vững vàng · Sức bền · Bền bỉ"
-stone_name: "Iddingsite"
-stone_topic: "Nối đất"
+title: Iddingsite — Vững vàng · Sức bền · Bền bỉ
+stone_name: Iddingsite
+stone_topic: Nối đất
 date: 2026-11-29 00:00:00 +0700
-category: "Đá năng lượng"
-description: "Iddingsite được Amber xếp trong nhóm nối đất, thiên về sự vững vàng, sức bền và khả năng giữ động lực. Điểm nhấn là tiếp tục có mặt với điều mình đã chọn, kể cả trong những ngày tiến độ chậm hoặc cảm xúc không còn hào hứng."
-author: "Amber Healing"
-reading_time: "2 phút"
+category: Đá năng lượng
+description: Iddingsite được Amber xếp trong nhóm nối đất, thiên về sự vững vàng, sức bền và khả năng giữ động lực. Điểm nhấn là tiếp tục có mặt với điều mình đã chọn, kể cả trong những ngày tiến độ chậm hoặc cảm xúc không còn hào hứng.
+author: Amber Healing
+reading_time: 2 phút
+cover: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Iddingsite.JPG/960px-Iddingsite.JPG
+cover_alt: Ảnh tư liệu Iddingsite; không phải ảnh sản phẩm Amber.
+image_group: false
+image_credit: 'Ảnh tư liệu Iddingsite; không phải ảnh sản phẩm Amber. [Ảnh: Matt Affolter (Transfered by Sporti/Original uploaded by Matt Affolter)](<https://commons.wikimedia.org/wiki/File:Iddingsite.JPG>) · [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0>).'
 ---
 
 Khởi đầu một việc có thể rất hào hứng. Giữ được nhịp khi sự mới mẻ qua đi mới là điều khó.
 
-*Phần mô tả năng lượng dưới đây dành riêng cho đá do Amber Healing phát hành, đã được thanh tẩy và kích hoạt bằng phương pháp Reiki. Đây là góc nhìn thực hành năng lượng của Amber; trải nghiệm cần được quan sát theo từng chiếc vòng và trạng thái của người đeo.*
+*Mô tả năng lượng dành riêng cho đá do Amber Healing phát hành, đã được thanh tẩy và kích hoạt Reiki; được chia sẻ theo góc nhìn thực hành năng lượng của Amber.*
 
 ## Vững vàng · Sức bền · Bền bỉ
 

@@ -1,17 +1,17 @@
 ---
-title: "AMAZONITE — BÌNH AN · CHÂN THẬT · KẾT NỐI"
+title: AMAZONITE — BÌNH AN · CHÂN THẬT · KẾT NỐI
 date: 2026-11-14 00:00:00 +0700
-category: "Đá năng lượng"
-description: "Amazonite gắn với sự bình an và khả năng diễn đạt chân thật — dịu lại, hiểu rõ điều đang cảm nhận và nói ra bằng sự tôn trọng."
-author: "Amber Healing"
-reading_time: "4 phút"
-cover: "/assets/stones/amazonite-1033.webp"
-cover_alt: "Những hạt Amazonite xanh pha vân trắng của Amber Healing"
+category: Đá năng lượng
+description: Amazonite gắn với sự bình an và khả năng diễn đạt chân thật — dịu lại, hiểu rõ điều đang cảm nhận và nói ra bằng sự tôn trọng.
+author: Amber Healing
+reading_time: 4 phút
+cover: /assets/stones/amazonite-1033.webp
+cover_alt: Những hạt Amazonite xanh pha vân trắng của Amber Healing
 gallery:
-  - src: "/assets/stones/amazonite-1033.webp"
-    alt: "Amazonite của Amber Healing, hạt đá với vân trắng tự nhiên"
-  - src: "/assets/stones/amazonite-1013.webp"
-    alt: "Amazonite của Amber Healing, những hạt tròn màu xanh dịu"
+- src: /assets/stones/amazonite-1033.webp
+  alt: Amazonite của Amber Healing, hạt đá với vân trắng tự nhiên
+- src: /assets/stones/amazonite-1013.webp
+  alt: Amazonite của Amber Healing, những hạt tròn màu xanh dịu
 ---
 
 Có những điều mình rất muốn nói, nhưng cứ đến lúc mở lời lại chần chừ. Sợ người kia buồn, sợ bị hiểu lầm, sợ cuộc trò chuyện trở thành tranh cãi. Thế là mình giữ lại, dù bên trong vẫn còn nhiều điều chưa được lắng nghe.

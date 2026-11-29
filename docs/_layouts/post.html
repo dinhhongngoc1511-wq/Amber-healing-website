@@ -28,7 +28,7 @@
 .article-body blockquote p:last-child{margin-bottom:0}
 .article-body a{color:#795622;text-decoration:underline;text-underline-offset:4px}
 .article-body img,.article-cover img{display:block;max-width:100%;height:auto;border-radius:8px}
-.article-cover{margin-block:0 36px}
+.article-cover{margin-block:0 36px}.image-credit{font-size:12px;line-height:1.6;margin-top:12px;color:var(--charcoal)}.image-credit p{margin:0}.image-credit a{color:inherit;text-decoration:underline}
 .article-body hr{border:0;border-top:1px solid var(--line);margin:34px 0}
 .article-body table{display:block;max-width:100%;overflow-x:auto;border-collapse:collapse;margin:28px 0;font-size:15px}
 .article-body th,.article-body td{border:1px solid var(--line);padding:12px 16px;text-align:left}
@@ -67,7 +67,7 @@
 </div>
 <div class="gallery-controls"><button type="button" class="gallery-arrow" aria-label="Ảnh trước" onclick="this.closest('.article-gallery').querySelector('.gallery-track').scrollBy({left:-this.closest('.article-gallery').querySelector('.gallery-track').clientWidth,behavior:'smooth'})">←</button><span>Vuốt sang trái để xem tiếp</span><button type="button" class="gallery-arrow" aria-label="Ảnh tiếp theo" onclick="this.closest('.article-gallery').querySelector('.gallery-track').scrollBy({left:this.closest('.article-gallery').querySelector('.gallery-track').clientWidth,behavior:'smooth'})">→</button></div>
 </section>
-{% elsif page.cover %}<div class="article-cover article-shell"><img src="{{ page.cover | relative_url }}" alt="{{ page.cover_alt | default: page.title | escape }}" loading="lazy" decoding="async"></div>{% endif %}
+{% elsif page.cover %}<figure class="article-cover article-shell"><img src="{{ page.cover | relative_url }}" alt="{{ page.cover_alt | default: page.title | escape }}" loading="lazy" decoding="async">{% if page.image_credit %}<figcaption class="image-credit">{{ page.image_credit | markdownify }}</figcaption>{% endif %}</figure>{% endif %}
 <article class="article-body article-shell">{{ content }}</article>
 {% if page.series %}
 {% assign prev_order = page.series_order | minus: 1 %}{% assign next_order = page.series_order | plus: 1 %}

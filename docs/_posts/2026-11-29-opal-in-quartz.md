@@ -1,17 +1,21 @@
 ---
-title: "Opal in Quartz — Trực giác · Sáng rõ · Sáng tạo"
-stone_name: "Opal in Quartz"
-stone_topic: "Trực giác"
+title: Opal in Quartz — Trực giác · Sáng rõ · Sáng tạo
+stone_name: Opal in Quartz
+stone_topic: Trực giác
 date: 2026-11-29 00:00:00 +0700
-category: "Đá năng lượng"
-description: "Opal in Quartz được Amber liên hệ với trực giác, sự sáng rõ và sáng tạo trong trạng thái cân bằng. Dòng đá này mang ý nghĩa tạo khoảng lặng để mình nghe được những ý tưởng bên trong và xem chúng có chỗ đứng nào trong thực tế."
-author: "Amber Healing"
-reading_time: "2 phút"
+category: Đá năng lượng
+description: Opal in Quartz được Amber liên hệ với trực giác, sự sáng rõ và sáng tạo trong trạng thái cân bằng. Dòng đá này mang ý nghĩa tạo khoảng lặng để mình nghe được những ý tưởng bên trong và xem chúng có chỗ đứng nào trong thực tế.
+author: Amber Healing
+reading_time: 2 phút
+cover: https://upload.wikimedia.org/wikipedia/commons/4/49/Quartz-Feldspar-Group-Opal-168091.jpg
+cover_alt: Ảnh tư liệu Opal in Quartz; không phải ảnh sản phẩm Amber.
+image_group: false
+image_credit: 'Ảnh tư liệu Opal in Quartz; không phải ảnh sản phẩm Amber. [Ảnh: Robert M. Lavinsky](<https://commons.wikimedia.org/wiki/File:Quartz-Feldspar-Group-Opal-168091.jpg>) · [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0>).'
 ---
 
 Khi đứng trước nhiều ý tưởng, mình có thể vừa hào hứng vừa khó nhận ra hướng nào thật sự phù hợp.
 
-*Phần mô tả năng lượng dưới đây dành riêng cho đá do Amber Healing phát hành, đã được thanh tẩy và kích hoạt bằng phương pháp Reiki. Đây là góc nhìn thực hành năng lượng của Amber; trải nghiệm cần được quan sát theo từng chiếc vòng và trạng thái của người đeo.*
+*Mô tả năng lượng dành riêng cho đá do Amber Healing phát hành, đã được thanh tẩy và kích hoạt Reiki; được chia sẻ theo góc nhìn thực hành năng lượng của Amber.*
 
 ## Trực giác · Sáng rõ · Sáng tạo
 
